@@ -1,0 +1,75 @@
+.timeline {
+  position: relative;
+  padding-left: 2.2rem;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--border);
+}
+
+.item {
+  position: relative;
+  margin-bottom: 2.8rem;
+}
+
+.item::before {
+  content: '';
+  position: absolute;
+  left: -2.55rem;
+  top: 0.4rem;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 2px solid var(--bg);
+  box-shadow: 0 0 8px rgba(0, 255, 210, 0.4);
+}
+
+.role {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 0.2rem;
+}
+
+.company {
+  font-family: var(--mono);
+  color: var(--accent);
+  font-size: 0.78rem;
+  letter-spacing: 1px;
+  margin-bottom: 0.15rem;
+}
+
+.date {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  color: var(--muted);
+  margin-bottom: 0.8rem;
+}
+
+.bullets {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.bullets li {
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.75;
+  padding-left: 1rem;
+  position: relative;
+}
+
+.bullets li::before {
+  content: '›';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
