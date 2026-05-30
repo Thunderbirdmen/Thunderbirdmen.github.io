@@ -2,8 +2,8 @@ export const data = {
   name: 'Tanishq Sahu',
   email: 'tanishqsahu101@gmail.com',
   phone: '+91 99358 46612',
-  github: 'https://github.com/YOUR_USERNAME',       // ← update this
-  linkedin: 'https://linkedin.com/in/YOUR_USERNAME', // ← update this
+  github: 'https://github.com/Thunderbirdmen',       // ← update this
+  linkedin: 'https://www.linkedin.com/in/tanishq-sahu-1a4660211/', // ← update this
   tagline: 'B.E. Computer Engineering · TIET Patiala',
   heroDesc:
     'Embedded systems engineer and EV cybersecurity researcher at C3iHub, IIT Kanpur. Building secure firmware, real-time DAQ systems, and attack simulation tooling — from silicon to CAN Bus to RF.',
